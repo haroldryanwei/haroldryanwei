@@ -1,0 +1,7 @@
+interface:
+  display_name: "FLAC3D-PFC Geomechanics Research"
+  short_description: "Design validated FLAC3D/PFC research workflows."
+  default_prompt: "Use $flac3d-pfc-geomechanics-research to design a validated numerical simulation workflow for my geomechanics research problem."
+
+policy:
+  allow_implicit_invocation: true

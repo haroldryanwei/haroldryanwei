@@ -1,0 +1,15 @@
+; FISH monitoring template
+; Treat as a scaffold and verify syntax in the target Itasca program.
+
+fish define monitor_disp
+  global disp_y = 0.0
+  ; Replace with project-specific gridpoint, wall, ball, or structural-element query.
+end
+
+fish define monitor_strength_indicator
+  global strength_indicator = 0.0
+  ; Replace with project-specific safety, crack, force, or stress indicator.
+end
+
+; fish history monitor_disp
+; fish history monitor_strength_indicator

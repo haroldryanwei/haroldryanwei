@@ -1,0 +1,30 @@
+; FLAC3D research template
+; Verify all commands with FLAC3D 7.0 documentation and installed examples.
+
+model new
+model title "FLAC3D geomechanics research template"
+
+; 1. Geometry and mesh
+; zone create ...
+
+; 2. Constitutive model and properties
+; zone cmodel assign ...
+; zone property ...
+
+; 3. Boundary conditions and initial stress
+; zone face apply ...
+; model gravity ...
+; model solve
+
+; 4. Optional seepage / fluid-mechanical settings
+; Configure only when the research question requires it.
+
+; 5. Staged excavation, rainfall, loading, or support
+; Use project-specific stages here.
+
+; 6. Histories and FISH monitoring
+; program call "fish_monitoring_template.dat"
+
+; 7. Solve and save
+; model solve
+; model save "final_state"

@@ -1,0 +1,28 @@
+; PFC3D research template
+; Verify all commands with PFC 7.0 documentation and installed examples.
+
+model new
+model title "PFC3D geomechanics research template"
+
+; 1. Domain and particle assembly
+; domain extent ...
+; ball distribute ...
+; model calm
+
+; 2. Contact model
+; contact cmodel assign ...
+; contact property ...
+
+; 3. Bonding or joint setup
+; Use linearpbond, smoothjoint, or flatjoint only when justified.
+
+; 4. Specimen boundaries and loading
+; wall generate ...
+; Apply confining pressure or axial velocity/loading.
+
+; 5. Histories and crack/force-chain outputs
+; program call "fish_monitoring_template.dat"
+
+; 6. Calibration solve
+; model cycle ...
+; model save "calibrated_state"
